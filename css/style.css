@@ -1,0 +1,158 @@
+@import url("reset.css");
+
+p {
+  text-transform: uppercase;
+  font-family: Lato, sans-serif;
+}
+
+.container__header {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header__title {
+  font-weight: 800;
+  font-size: 32px;
+  color: #2f302c;
+}
+
+.header__subtitle {
+  color: #7e7f7c;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.container__body {
+  display: flex;
+  gap: 80px;
+}
+
+.body__login {
+  margin-left: 10px;
+  margin-top: 82px;
+}
+
+.log-in__form {
+  display: flex;
+  flex-direction: column;
+  width: 550px;
+}
+
+.form__texts {
+  display: flex;
+  flex-direction: column;
+}
+
+.text__main {
+  color: #2f302c;
+  font-size: 32px;
+  font-family: "Lato",sans-serif;
+  font-weight: 800;
+  margin-top: 0px;
+  margin-bottom: 36px;
+}
+
+.text__main,
+.signin__text {
+  color: #7e7f7c;
+  font-size: 16px;
+  font-style: normal;
+  font-family: "Lato",sans-serif;
+  font-weight: 500;
+  margin-top: 0px;
+}
+
+.signin__text {
+  margin-left: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.signin__text:hover {
+  text-decoration: underline;
+  color: #70706e;
+}
+
+
+.form__input {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+
+.input__row {
+  display: flex;
+  gap: 40px;
+}
+
+
+.input__main,
+.column__input {
+  font-family: Lato, sans-serif;
+  padding: 5px;
+  border-bottom: 1px solid #d4d4d4;
+  height: 44px;
+}
+
+.input__main:focus-visible,
+.column__input:focus-visible {
+  outline: none;
+}
+
+.input__main {
+  width: 336px;
+}
+
+
+.button {
+  margin-top: 72px;
+  width: 336px;
+  height: 44px;
+  background-color: #2F302C;
+  color: white;
+  font-weight: 500;
+  font-family: Lato, sans-serif;
+}
+
+
+.body__img {
+  margin-top: 82px;
+  width: 600px;
+  height: 496px;
+  background-color: #F6F6F6;
+}
+
+.img__main {
+  margin-left: 172px;
+}
+
+.img__button {
+  position: relative;
+  top: -248px;
+  left: 88px;
+  width: 58px;
+  height: 28px;
+  background-color: rgba(206, 0, 0, 1);
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-family: Lato, sans-serif;
+  line-height: 20px;
+  padding-left: 12.25px;
+  padding-top: 4px;
+}
+
+.img__text {
+  display: inline-block;
+  position: relative;
+  top: -267px;
+  left: 88px;
+  text-transform: uppercase;
+  font-weight: 800;
+  width: 184px;
+  font-size: 32px;
+}
